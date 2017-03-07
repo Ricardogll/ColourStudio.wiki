@@ -29,7 +29,7 @@ Ricardo Gutierrez:
 * Responsability: Code
 
 
-[* Github link:](https://github.com/Ricardogll)
+* Github link: [Ricardogll](https://github.com/Ricardogll)
 
 
 Carlos Sans:
