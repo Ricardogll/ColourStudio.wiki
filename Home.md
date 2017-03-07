@@ -2,4 +2,4 @@
 
 # **Game Title**
 
-# ** Gun Smoke description**
+# **Gun Smoke description**
