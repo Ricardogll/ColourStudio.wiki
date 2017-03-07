@@ -18,7 +18,7 @@ Image in-game
 
 * Albert Morros:
 
-Responsability: 
+Responsability: QA
 
 
 Github link:
@@ -26,7 +26,7 @@ Github link:
 * Ricardo Gutierrez:
 
 
-Responsability: 
+Responsability: Code
 
 
 Github link:
@@ -35,7 +35,7 @@ Github link:
 * Carlos Sans:
 
 
-Responsability: 
+Responsability: Art/Design
 
 
 Github link:
@@ -43,7 +43,7 @@ Github link:
 
 * Aitor Vélez:
 
-Responsability: 
+Responsability: Management
 
 
 Github link:
