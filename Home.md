@@ -6,9 +6,13 @@
 Gun Smoke
 
 # **Gun Smoke description**
+Gun Smoke is a vertical scrolling shooter developed by Capcom in 1985. Is similar to _1942_ and _Commando_, developed by Capcom too, but with some differences.
 ![](http://www.hardcoregaming101.net/gunsmoke/arcade-13.png)
 
 Image in-game
 
-Gun Smoke is a vertical scrolling shooter developed by Capcom in 1985. Is similar to _1942_ and _Commando_, developed by Capcom too, but with some differences. 
+## **Memebers**
+
+
+ 
 
