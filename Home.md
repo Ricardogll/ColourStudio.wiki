@@ -14,7 +14,7 @@ Gun Smoke is a vertical scrolling shooter developed by Capcom in 1985. Is simila
 Image in-game
 
 ## Members
-
+·
 ## Index
 
 
