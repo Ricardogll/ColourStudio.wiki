@@ -16,37 +16,37 @@ Image in-game
 ## Members
 
 
-* Albert Morros:
+Albert Morros:
 
-Responsability: QA
-
-
-Github link:
-
-* Ricardo Gutierrez:
+* Responsability: QA
 
 
-Responsability: Code
+* Github link:
+
+Ricardo Gutierrez:
 
 
-Github link:
+* Responsability: Code
 
 
-* Carlos Sans:
+* Github link:
 
 
-Responsability: Art/Design
+Carlos Sans:
 
 
-Github link:
+* Responsability: Art/Design
 
 
-* Aitor Vélez:
-
-Responsability: Management
+* Github link:
 
 
-Github link:
+Aitor Vélez:
+
+* Responsability: Management
+
+
+* Github link:
 ## Index
 
 
