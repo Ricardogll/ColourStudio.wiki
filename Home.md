@@ -21,7 +21,7 @@ Albert Morros:
 * Responsability: QA
 
 
-* Github link:[albertmorrosmasana](https://github.com/albertmorrosmasana)
+* Github link: [albertmorrosmasana](https://github.com/albertmorrosmasana)
 
 Ricardo Gutierrez:
 
@@ -46,7 +46,7 @@ Aitor Vélez:
 * Responsability: Management
 
 
-* Github link:
+* Github link: [aiveto98](https://github.com/aiveto98)
 ## Index
 
 
