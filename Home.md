@@ -49,8 +49,9 @@ Aitor Vélez:
 * Github link: [aiveto98](https://github.com/aiveto98)
 ## Index
 
-[https://github.com/Ricardogll/ColourStudio/wiki](Home)
-
-
- 
-
+[Home](https://github.com/Ricardogll/ColourStudio/wiki)
+[Art](https://github.com/Ricardogll/ColourStudio/wiki/Art)
+[Audio](https://github.com/Ricardogll/ColourStudio/wiki/Audio)
+[Design](https://github.com/Ricardogll/ColourStudio/wiki/Design)
+[General Analysis](https://github.com/Ricardogll/ColourStudio/wiki/General-Analysis)
+[UI](https://github.com/Ricardogll/ColourStudio/wiki/UI)
