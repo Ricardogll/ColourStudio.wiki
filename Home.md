@@ -1,4 +1,4 @@
-# **Colour Studio Project 1: Gun Smoke**
+# **Colour Studio: Gun Smoke**
 
 # **Game Title**
 ![](http://cdn.foroarcade.com/2016/01/Arcade-Game-Gun.Smoke_.jpg)
