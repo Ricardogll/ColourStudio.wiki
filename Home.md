@@ -20,12 +20,15 @@ Responsability:
 Github link:
 
 * Ricardo Gutierrez:
-
+Responsability: 
+Github link:
 * Carlos Sans:
-
+Responsability: 
+Github link:
 * Aitor Vélez:
 
-
+Responsability: 
+Github link:
 ## Index
 
 
