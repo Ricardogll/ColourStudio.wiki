@@ -21,7 +21,7 @@ Albert Morros:
 * Responsability: QA
 
 
-* Github link:
+* Github link:[albertmorrosmasana](https://github.com/albertmorrosmasana)
 
 Ricardo Gutierrez:
 
