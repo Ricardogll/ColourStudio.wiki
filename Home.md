@@ -38,7 +38,7 @@ Carlos Sans:
 * Responsability: Art/Design
 
 
-* Github link:
+* Github link:[CarlosSansAgut](https://github.com/CarlosSansAgut)
 
 
 Aitor Vélez:
