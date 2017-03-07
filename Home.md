@@ -16,9 +16,9 @@ Image in-game
 ## Members
 * Albert Morros:
 
-`Responsability: `
-`Github link:
-`
+Responsability: 
+Github link:
+
 * Ricardo Gutierrez:
 
 * Carlos Sans:
