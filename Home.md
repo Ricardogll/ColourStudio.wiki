@@ -6,7 +6,7 @@
 Gun Smoke
 
 # **Gun Smoke description**
-![](http://www.vgmpf.com/Wiki/images/0/0c/Gun.Smoke_-_NES_-_Hicksville.png)
+![](http://www.hardcoregaming101.net/gunsmoke/arcade-13.png)
 
 Image in-game
 
