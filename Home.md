@@ -11,7 +11,7 @@ Gun Smoke is a vertical scrolling shooter developed by Capcom in 1985. Is simila
 
 In the game you control Billy Bob, the main character, who is armed with two pistols and you have to track down some of the most dangerous outlaws of the wild west.
 
-The game has six levels, where the difficulty increases in each one. along the way, you will have to fight with gunslingers, demolitionists, snipers, rifleman and indians.
+The game has six levels, where the difficulty increases in each one. Along the way, you will have to fight with gunslingers, demolitionists, snipers, rifleman and indians.
 
 ![](http://www.hardcoregaming101.net/gunsmoke/arcade-13.png)
 
