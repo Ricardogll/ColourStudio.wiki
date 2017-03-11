@@ -42,6 +42,57 @@ _Space invaders, 1979_
 
 _Shoot'em ups_ games were popular in the 1980s and the 1990s. While the years passed, the games were having considerable movement imporvement and graphic progress.
 
+# **Final Bosses**
+
+![](http://www.romsformame.com/obrazky/gunsmoke.jpg)  
+
+_Final boss of map 1_  
+
+
+![](http://www.vizzed.com/vizzedboard/retro/user_screenshots/saves10/104941/GUNSMOKE--GunSmoke%20World_Jan12%2018_12_59.png)
+
+_Final boss of map 2_  
+
+
+![](http://cdn.wikimg.net/strategywiki/images/1/1b/Gun.Smoke_NES_wanted_4.png)
+
+_Final boss of map 3_  
+
+
+![](http://cdn.wikimg.net/strategywiki/images/1/10/Gun.Smoke_NES_wanted_2.png)
+
+_Final boss of map 4_  
+
+
+![](http://www.hardcoregaming101.net/gunsmoke/arcade-boss5.png)
+
+_Final boss of map 5_  
+
+
+![](http://cdn.wikimg.net/strategywiki/images/f/fb/Gun.Smoke_ARC_wanted_6.png)
+
+_Final boss of map 6_  
+
+
+![](http://www.hardcoregaming101.net/gunsmoke/arcade-11.png)
+
+_Final boss of map 7_  
+
+
+![](http://orig03.deviantart.net/5643/f/2014/310/4/a/gun_smoke___los_pubro__wanted__poster_by_sirdrak-d85h2tv.png)
+
+_Final boss of map 8_  
+
+
+![](http://cdn.wikimg.net/strategywiki/images/b/bc/Gun.Smoke_ARC_wanted_9.png)
+
+_Final boss of map 9_  
+
+
+![](http://www.hardcoregaming101.net/gunsmoke/arcade-boss10.png)
+
+_Final boss of map 10_
+
 
 
 
