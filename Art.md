@@ -29,3 +29,7 @@
 
 
 [Round 10 map](https://github.com/Ricardogll/ColourStudio/blob/master/Maps/GunSmoke-Round10.png)
+
+# **Sprites**
+
+All the sprites can be found following this LINK.
