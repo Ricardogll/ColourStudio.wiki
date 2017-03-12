@@ -9,7 +9,7 @@ The town where the plot is set, was an old gold bustling area. Now is the target
 In the gaming machine there where tree buttons. You could shoot to your front,60 grades right and left, and 30 grades right and left.
 
 ![Gunsmoke arcade controls](http://4.bp.blogspot.com/-N0nDmzL4i5g/ToMW7mXdxPI/AAAAAAAAA5w/03A8aNVVWo8/s1600/gunsmoke+shots.jpg)
-
+![Gunsmoke Gaming Machine](http://4.bp.blogspot.com/_fRjgEutDapA/SgmmmuxmBSI/AAAAAAAAAE0/zWD8WhDA8GU/s320/DSC00154.JPG)
 # **Enemies**
 
 * Gunmen: The majority of the enemies that you will face throughout the game are the Wingates' low-level hired gunmen. They can appear on the screen from any number of directions (although primarily from the front in the beginning), and they tend to stick around until either you or one of them die. They fall down after only one shot. They're not very fast, but they are trigger happy and will fill the screen with bullets if you let too many of them survive. The gray ones approach you from the ground while the purple ones tend to shoot at you from balconies and cliffs.
