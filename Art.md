@@ -14,6 +14,7 @@ The art in this map is quite similar to the previous one, but this time there ar
 
 ROUND 3:
 
+In this map we can see an important change.The ground of this level is of grass. The main part of the map is a river in the middle and ground in both sides. To cross the river there are some bridges.You can't fall into the river because it acts as a wall.At the end of this map you will have to find against the Boss Ninja.
 
 
 [Round 3 map](https://github.com/Ricardogll/ColourStudio/blob/master/Maps/GunSmoke-Round3.png)
