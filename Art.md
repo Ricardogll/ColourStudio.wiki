@@ -38,6 +38,7 @@ This map can be divided in 3 parts. The first part and the third part are very s
 ROUND 7:
 
 This map has the same art style as the ROUND 4 map. At the end of this map you will have to find against the Boss Goldsmith.
+
 [Round 7 map](https://github.com/Ricardogll/ColourStudio/blob/master/Maps/GunSmoke-Round7.png)
 
 ROUND 8:
