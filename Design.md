@@ -35,3 +35,6 @@ In the gaming machine there where tree buttons. You could shoot to your front,60
 
 ![Power-ups](https://github.com/Ricardogll/ColourStudio/blob/master/Wiki%20material/Power-ups.png)
 
+# **References**
+Author: Procyon. Títle: Gun.Smoke[online]. Site: strategywiki.org Last editor: Garrett 14, March 2012 Consult date: March 11th 2017. <http://strategywiki.org/wiki/Gun.Smoke>
+
