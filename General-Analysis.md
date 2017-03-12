@@ -97,7 +97,7 @@ _Final boss of map 10_
 
 Gun.Smoke was ported to many systems, including the MSX and Commodore 64. In Europe, it was released on the Amstrad CPC and Sinclair ZX Spectrum under the name Desperado. The game was also ported to the Famicom Disk System and NES in 1988, with some alterations. The original arcade version was released on several later generation platforms under compilation titles such as Capcom Generation 4 and Capcom Classics Collection.
 
-http://strategywiki.org/wiki/Gun.Smoke
+
 
 
 
