@@ -32,11 +32,12 @@ This map is a mix of the ROUND 3 map and ROUND 1 map.We can see a far west destr
 
 ROUND 6:
 
-This map can be divided in 3 parts. The first part and the third part are very similar. Both show desert ground with some typical wooden walls from native American camps. When the "first part" of the map is about to be finished we can find native American  tents. At the end of the third and last part of the map there are more native American tents which are full of enemies.The second part of the map has 4 hills that make you dodge while walking.The ground of this part of the map is grass. 
+This map can be divided in 3 parts. The first part and the third part are very similar. Both show desert ground with some typical wooden walls from native American camps. When the "first part" of the map is about to be finished we can find native American  tents. At the end of the third and last part of the map there are more native American tents which are full of enemies.The second part of the map has 4 hills that make you dodge while walking.The ground of this part of the map is grass.At the end of this map you will have to find against the Wolf Chief. 
 [Round 6 map](https://github.com/Ricardogll/ColourStudio/blob/master/Maps/GunSmoke-Round6.png)
 
 ROUND 7:
 
+This map has the same art style as the ROUND 4 map. At the end of this map you will have to find against the Boss Goldsmith.
 [Round 7 map](https://github.com/Ricardogll/ColourStudio/blob/master/Maps/GunSmoke-Round7.png)
 
 ROUND 8:
