@@ -43,7 +43,7 @@ This map has the same art style as the ROUND 4 map. At the end of this map you w
 
 ROUND 8:
 
-At the end of this map you will have to find against the Boss Cutter.
+This level has a dirt road at the center of the screen. At both sides of the road we can see grass. This level has also 3 lakes, which makes the player walk through a tight way.  At the end of this map you will have to find against the Los Pubro.
 
 [Round 8 map](https://github.com/Ricardogll/ColourStudio/blob/master/Maps/GunSmoke-Round8.png)
 
