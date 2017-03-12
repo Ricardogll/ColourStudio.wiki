@@ -21,10 +21,13 @@ In this map we can see an important change.The ground of this level is of grass.
 
 ROUND 4:
 
+This map is completely different from the previous one. We are again in the desert. The enemies jump from a hill.At the end of this map you will have to find against the Boss Cutter.
+
 [Round 4 map](https://github.com/Ricardogll/ColourStudio/blob/master/Maps/GunSmoke-Round4.png)
 
 ROUND 5:
 
+This map is a mix of the ROUND 3 map and ROUND 1 map.We can see a far west destroyed town, buildings appear in groups of 5-10 houses. The map also has a river with bridges.At the end of this map you will have to find against the Boss PigJoe.
 [Round 5 map](https://github.com/Ricardogll/ColourStudio/blob/master/Maps/GunSmoke-Round5.png)
 
 ROUND 6:
