@@ -8,7 +8,7 @@ The town where the plot is set, was an old gold bustling area. Now is the target
 Gun.Smoke is similar to 1942 and Commando, also developed by Capcom, but with some differences. This game is a scrolling shooter in which the screen scrolls upward automatically and players only have three ways to shoot, using three buttons for left, right, and center shooting. The player can also change the way the gunman shoots through button combinations. The player dies by getting shot or struck by enemies otherwise by getting caught between an obstacle and the bottom of the screen. The player can collect special items, including a horse for protection up to three hits (or get killed by an obstacle), boots for speed of movement, bullets for faster shots and rifles for longer shot range. These items are found by shooting barrels and rifles, boots, and bullets can stock up to five. Some items that add score points include stars, bottles, bags, dragonflies, and cows, but two other items to watch out for are the yashichi, which is a 1up and the cattle skull, which reduces Billy's power.
 
 
-http://wikivisually.com/wiki/Gunsmoke_(video_game)
+
 
 # **Controls**
 
@@ -65,3 +65,4 @@ In the gaming machine there where tree buttons. You could shoot to your front,60
 # **References**
 Author: Procyon. Títle: Gun.Smoke[online]. Site: strategywiki.org Last editor: Garrett 14, March 2012 Consult date: March 11th 2017. <http://strategywiki.org/wiki/Gun.Smoke>
 
+http://wikivisually.com/wiki/Gunsmoke_(video_game)
