@@ -43,13 +43,19 @@ This map has the same art style as the ROUND 4 map. At the end of this map you w
 
 ROUND 8:
 
+At the end of this map you will have to find against the Boss Cutter.
+
 [Round 8 map](https://github.com/Ricardogll/ColourStudio/blob/master/Maps/GunSmoke-Round8.png)
 
 ROUND 9:
 
+In this level we can see the same town that appears in the first level, but this time the houses are very damaged.At the end of this map you will have to find against the Boss Fat Man.
+
 [Round 9 map](https://github.com/Ricardogll/ColourStudio/blob/master/Maps/GunSmoke-Round9.png)
 
 ROUND 10:
+
+The final round map is very similar to the ROUND 3 map. The art style is the same. We can see a river and bridges that help  us to cross from one side to another.At the end of this map you will have to find against the Bosses Wingate Family.
 
 [Round 10 map](https://github.com/Ricardogll/ColourStudio/blob/master/Maps/GunSmoke-Round10.png)
 
