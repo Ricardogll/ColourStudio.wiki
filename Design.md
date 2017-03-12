@@ -3,6 +3,12 @@
 The town where the plot is set, was an old gold bustling area. Now is the target of bandits, who kill mercilessly to steal gold dust from the people. In order to maintain the peace, people donate their gold to place a reward on the head of this bandits.At this time, the main character Billy, who is 21, is going to rescue the town and the villagers.
 
 ![Arcade game poster](https://upload.wikimedia.org/wikipedia/en/8/81/Gunsmoke_game_flyer.png)
+# **Gameplay**
+
+Gun.Smoke is similar to 1942 and Commando, also developed by Capcom, but with some differences. This game is a scrolling shooter in which the screen scrolls upward automatically and players only have three ways to shoot, using three buttons for left, right, and center shooting. The player can also change the way the gunman shoots through button combinations. The player dies by getting shot or struck by enemies otherwise by getting caught between an obstacle and the bottom of the screen. The player can collect special items, including a horse for protection up to three hits (or get killed by an obstacle), boots for speed of movement, bullets for faster shots and rifles for longer shot range. These items are found by shooting barrels and rifles, boots, and bullets can stock up to five. Some items that add score points include stars, bottles, bags, dragonflies, and cows, but two other items to watch out for are the yashichi, which is a 1up and the cattle skull, which reduces Billy's power.
+
+
+http://wikivisually.com/wiki/Gunsmoke_(video_game)
 
 # **Controls**
 
