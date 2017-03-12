@@ -1,4 +1,4 @@
-# **Description of the maps**
+# **Level Art**
 ROUND 1:
 
 In the first round the game starts in a typical far west town. At first sight we can see rows of houses to both sides of the map. When the map is about to end a lake can be found. This lake forces you to walk through a narrow pass. At the end of this map you will have to find against the Boss Master.
