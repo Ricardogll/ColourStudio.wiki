@@ -63,4 +63,7 @@ The final round map is very similar to the ROUND 3 map. The art style is the sam
 
 # **Sprites**
 
-All the sprites can be found following this LINK.
+All the sprites can be found following this [LINK](https://github.com/Ricardogll/ColourStudio/tree/master/GunSmoke_Sprites2).
+
+# **Mood Analysis**
+
