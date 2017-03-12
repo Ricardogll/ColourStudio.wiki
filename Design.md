@@ -33,5 +33,5 @@ In the gaming machine there where tree buttons. You could shoot to your front,60
 # **Bosses**
 # **Power-ups**
 
-![Power-ups](https://github.com/Ricardogll/ColourStudio/blob/master/Wiki%20material/Gunsmoke%20Power-ups.png)
+
 
