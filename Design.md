@@ -31,5 +31,7 @@ In the gaming machine there where tree buttons. You could shoot to your front,60
 * Bull: Less of an enemy, and more of an innocent bystander, bulls are not a threat unless they are threatened. They are content to peacefully stand around unless you happen to shoot them. If you do, they will start moving down the screen. In fact, the more they get shot, the faster they will move. Regardless of speed, if one touches you, you will get trampled or gored by them, so steer clear and let them run past you.
 
 # **Bosses**
+# **Power-ups**
 
+![Power-ups](https://github.com/Ricardogll/ColourStudio/blob/master/Wiki%20material/Gunsmoke%20Power-ups.png)
 
