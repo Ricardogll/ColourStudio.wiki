@@ -6,4 +6,6 @@ The town where the plot is set, was an old gold bustling area. Now is the target
 
 # **Controls**
 
+In the gaming machine there where tree buttons. You could shoot to your front,60 grades right and left, and 30 grades right and left.
+
 ![Gunsmoke arcade controls](http://4.bp.blogspot.com/-N0nDmzL4i5g/ToMW7mXdxPI/AAAAAAAAA5w/03A8aNVVWo8/s1600/gunsmoke+shots.jpg)
