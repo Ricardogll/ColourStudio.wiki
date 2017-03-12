@@ -29,3 +29,7 @@ In the gaming machine there where tree buttons. You could shoot to your front,60
 * Native hatchet thrower: There is a third variety of weapon that the native Americans will use to defend their territory: the hatchet. Practiced warriors can throw these small ax-like blades with tremendous force. The hatchets are large and they are thrown fast. Though they can be shot down like the arrows, you shouldn't count on your ability to react quickly enough to them given how much activity will be going on around you when the hatchets appear. Instead, take out the source as quickly as possible so that you don't have to worry about dealing with the hatchets at all.
 
 * Bull: Less of an enemy, and more of an innocent bystander, bulls are not a threat unless they are threatened. They are content to peacefully stand around unless you happen to shoot them. If you do, they will start moving down the screen. In fact, the more they get shot, the faster they will move. Regardless of speed, if one touches you, you will get trampled or gored by them, so steer clear and let them run past you.
+
+# **Bosses**
+
+
