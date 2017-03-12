@@ -95,7 +95,15 @@ _Final boss of map 10_
 
 # **Versions**
 
-Gun.Smoke was ported to many systems, including the MSX and Commodore 64. In Europe, it was released on the Amstrad CPC and Sinclair ZX Spectrum under the name Desperado. The game was also ported to the Famicom Disk System and NES in 1988, with some alterations. The original arcade version was released on several later generation platforms under compilation titles such as Capcom Generation 4 and Capcom Classics Collection.
+Gun Smoke was ported to many systems, including the MSX and Commodore 64. In Europe, it was released on the Amstrad CPC and Sinclair ZX Spectrum under the name Desperado. The game was also ported to the Famicom Disk System and NES in 1988, with some alterations. The original arcade version was released on several later generation platforms under compilation titles such as Capcom Generation 4 and Capcom Classics Collection.
+
+# **Differences between the arcade version and the NES version**
+
+There are some differences between the two versions. In the NES version there were only six levels, so six final bosses (Master, Ninja, Cutter, Wolf Chief, Los Pubro, and Fat Man). Billy has more weapons to choose, including a shotgun, a machine gun, a smart bomb and a magnum. 
+
+In this version there was a storyline. The final boss, the Wingate family, in the NES version were a gang and not a father and their sons. The bosses had their appereance changed. For example, Master wore a red shirt and blue jeans.
+
+Finnally, four of the final bosses had their name changed. Master to Bandit Bill, Wolf Chief to Devil Hawk, Fat Man to Fat Man Joe and Los Pubro to Wingate.
 
 
 
