@@ -31,6 +31,27 @@ In the gaming machine there where tree buttons. You could shoot to your front,60
 * Bull: Less of an enemy, and more of an innocent bystander, bulls are not a threat unless they are threatened. They are content to peacefully stand around unless you happen to shoot them. If you do, they will start moving down the screen. In fact, the more they get shot, the faster they will move. Regardless of speed, if one touches you, you will get trampled or gored by them, so steer clear and let them run past you.
 
 # **Bosses**
+
+* Master: is the final boss of the first map. He wears a brown hat with a purple scarf. Whenever he is hit, he gets on his belly to avoid the shots. He uses a Winchester as a weapon and the reward for killing him is 10,000 dollars.
+
+* Roy: is the final boss of the second map. His clothes are red and he uses knives as a weapon. Roy can avoid the shots doing backflips. The reward is 12,000 dollars
+
+* Ninja: is the final boss of the third map. He wears red clothes also and he throws shurikens, while he is in the air. The reward for killing him is 15,000 dollars.
+
+* Cutter: is the final boss of the fourth map. He is bald-headed and he will try to kill you by throwing razor-sharp boomerangs. The reward is 15,000 dollars too.
+
+* Pig Joe: is the final boss of the fifth map. He has no shirt but he has a lot of dynamite strapped around him. The reward for killing him is 20,000 dollars.
+
+* Wolf Chief: is the final boss of the sixth map. He is the chief of a native indian tribe. His weapon is a shotgun and the reward for killing him is 80,000 dollars.
+
+* Goldsmith: is the final boss of the seventh map. He wears a blue outfit with a brown jacket. He usually shots when there is some distance between him and you. The reward is 20,000 dollars.
+
+* Los Pubro: is the final boss of the eighth map. He is a mexican bandit that has the same weapon as Billy Bob, a double pistol and the reward for killing him is 25,000 dollars.
+
+* Fat Man: is the final boss of the nineth map. His weapon is a machine gun and the reward is 30,000 dollars.
+
+* Wingate family: they are the final bosses of the final map. They are a father and their sons.The sons can be eliminated easily but kill the father is more difficult because he uses the same strategy that Master. The sons use machine guns and the father uses a rifle. The reward for killing them is 80,000 dollars.
+
 # **Power-ups**
 
 ![Power-ups](https://github.com/Ricardogll/ColourStudio/blob/master/Wiki%20material/Power-ups.png)
