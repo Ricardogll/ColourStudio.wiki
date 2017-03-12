@@ -65,4 +65,4 @@ In the gaming machine there where tree buttons. You could shoot to your front,60
 # **References**
 Author: Procyon. Títle: Gun.Smoke[online]. Site: strategywiki.org Last editor: Garrett 14, March 2012 Consult date: March 11th 2017. <http://strategywiki.org/wiki/Gun.Smoke>
 
-http://wikivisually.com/wiki/Gunsmoke_(video_game)
+Author: Bensin. Title: Gun.Smoke[online]. Site: www.wikipedia.org. Last editor: Ferret 28 ,February 2017 Consult date: 11th March 2017. <https://en.wikipedia.org/wiki/Gun.Smoke>
