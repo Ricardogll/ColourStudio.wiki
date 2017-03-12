@@ -12,7 +12,7 @@ In the gaming machine there where tree buttons. You could shoot to your front,60
 
 # **Enemies**
 
-*Gunmen: The majority of the enemies that you will face throughout the game are the Wingates' low-level hired gunmen. They can appear on the screen from any number of directions (although primarily from the front in the beginning), and they tend to stick around until either you or one of them die. They fall down after only one shot. They're not very fast, but they are trigger happy and will fill the screen with bullets if you let too many of them survive. The gray ones approach you from the ground while the purple ones tend to shoot at you from balconies and cliffs.
+1*Gunmen: The majority of the enemies that you will face throughout the game are the Wingates' low-level hired gunmen. They can appear on the screen from any number of directions (although primarily from the front in the beginning), and they tend to stick around until either you or one of them die. They fall down after only one shot. They're not very fast, but they are trigger happy and will fill the screen with bullets if you let too many of them survive. The gray ones approach you from the ground while the purple ones tend to shoot at you from balconies and cliffs.
 
 *Riflemen: Riflemen are a bit more sophisticated and discerning than Gunmen. They make their appearance on to the screen, shoot at Billy three or four times, and then make a speedy exit. They're not there to fight with you for the long haul. They sometimes appear in groups, and they take more than one shot to kill. The purple riflemen appear from the top of the screen, and retreat back to the top after firing. Alternatively, the gray riflemen appear from the sides, and retreat to the side they appeared from.
 
