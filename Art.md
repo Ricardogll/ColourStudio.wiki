@@ -1,10 +1,10 @@
 # **Concept Art**
 ROUND 1:
 
-In the first round the game starts in a typical far west town. At first sight we can see rows of houses to both sides of the map. Among the whole map, we can find 14 barrels which can contain power-ups or new weapons.
-
+In the first round the game starts in a typical far west town. At first sight we can see rows of houses to both sides of the map. When the map is about to end a lake can be found. This lake forces you to walk through a narrow pass.
 
 [Round 1 map](https://github.com/Ricardogll/ColourStudio/blob/master/Maps/GunSmoke-Round1.png)
+
 
 
 [Round 2 map](https://github.com/Ricardogll/ColourStudio/blob/master/Maps/GunSmoke-Round2.png)
